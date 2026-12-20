@@ -219,3 +219,16 @@ Section: base
 Priority: optional
 Description: Self-hosted audiobook and podcast server
 
+Package: audiobookshelf
+Version: 3.0.0
+Architecture: amd64
+Maintainer: advplyr
+Filename: ./audiobookshelf_3.0.0_amd64.deb
+Size: 34455864
+MD5sum: bca989475088e64bd43a99e19c3dc76d
+SHA1: 9bb4d25254af962fa8dee20d8342edf7509c9f45
+SHA256: 743eb131b9f70fd64445e8fc13a09000dc149ccc5ff939872943f248d09538ac
+Section: base
+Priority: optional
+Description: Self-hosted audiobook and podcast server
+
